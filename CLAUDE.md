@@ -3,6 +3,14 @@
 This repository is a public record of the MSFS 2024, NVIDIA and Windows settings on one simulator PC, so any setup
 can be restored. It holds settings values and research only.
 
+## Start every new chat here
+
+Read `README.md`, `settings/current.md` and the newest entries in `CHANGELOG.md`.
+
+Also read the CMGitR baseline (mcsyme11-byte/CMGitR): README road plan, CORE-RULES.md, NO-AI-SLOP.md. This
+repository's own rules win, except that CMGitR's safety, privacy, confidentiality and accuracy rules are the
+minimum.
+
 ## Privacy (this repository is public)
 
 - **Never include:** PC names, Windows user names, personal file paths (write `%APPDATA%`, `%LOCALAPPDATA%` or

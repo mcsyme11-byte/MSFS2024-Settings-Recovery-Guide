@@ -6,6 +6,12 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-20
 
+### 17:25 · Repository: CMGitR baseline adopted
+
+Decided 2026-12-20: CMGitR (mcsyme11-byte/CMGitR) is the shared baseline for this repository. Its safety, privacy,
+confidentiality and accuracy rules are the minimum; this repository's own rules win on everything else.
+`CLAUDE.md` now points to it. No settings changed.
+
 ### 14:50 · Settings from the similar-rigs comparison (set by hand, mid-flight)
 
 Set from the table in `research/MSFS 2024 settings for similar rigs.md`. Not yet read back on screen; see
