@@ -20,11 +20,6 @@ pilot's own pace.
 - [ ] Volumetric clouds Ultra once the rest is smooth.
 - [ ] When a setup is confirmed good, save it as a dated snapshot in `settings/`.
 
-## Repository
-
-- [ ] Mission patch: the real patch replaces `brand/settings-guide-patch-placeholder.svg` (requested from the
-      portfolio chat, Dec 20, 2026). When adopted, add the trademark line under every credit line.
-
 ---
 
 <p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
