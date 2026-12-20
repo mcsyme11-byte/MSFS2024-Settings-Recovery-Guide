@@ -1,3 +1,5 @@
+<img src="../brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # Current settings (in use since 2026-12-20)
 
 Set on 2026-12-20 at about 14:50, mid-flight, from the comparison table in
@@ -91,6 +93,4 @@ Changed rows are in **bold**. To undo a row, set it back to the "Baseline" value
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

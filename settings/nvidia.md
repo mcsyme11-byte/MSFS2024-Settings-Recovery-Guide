@@ -1,3 +1,5 @@
+<img src="../brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # NVIDIA settings
 
 Read on screen on 2026-12-20 unless marked otherwise.
@@ -39,6 +41,4 @@ To reset the profile: Manage 3D Settings › Program Settings › select the sim
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

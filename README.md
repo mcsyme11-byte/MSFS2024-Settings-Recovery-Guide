@@ -1,3 +1,5 @@
+<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # MSFS 2024 Settings Recovery Guide
 
 A complete, dated record of every setting that affects Microsoft Flight Simulator 2024 on one simulator PC: the
@@ -32,6 +34,9 @@ each one.
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change, dated, with old value → new value and the result. |
 | [`templates/snapshot-template.md`](templates/snapshot-template.md) | Blank form for recording a new snapshot. |
 | [`research/`](research/) | The research behind the settings: stutter causes and what similar PCs run. |
+| [`TODO.md`](TODO.md) | Open items: values to confirm, tests to fly, repository work. |
+| [`dev/`](dev/) | The wording and privacy check (`check_wording.py`) and the commit check setup. GitHub runs the check after every push. |
+| [`brand/`](brand/) | The repository's patch (a placeholder until the real patch is adopted). |
 
 ## Rules for keeping this record
 
@@ -48,12 +53,10 @@ each one.
 
 This repository is public. It contains settings values only: no PC or Windows user names, no personal file paths,
 no Wi-Fi or network names, no Xbox or VATSIM identities and no callsigns. Folders on the PC are written generically
-(for example `%APPDATA%`). See [`CLAUDE.md`](CLAUDE.md) for the full rules.
+(for example `%APPDATA%`). `dev/check_wording.py` scans every document for personal paths and e-mail addresses
+before each commit and after each push. See [`CLAUDE.md`](CLAUDE.md) for the full rules.
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-<br>
-<sub><i>Not affiliated with Microsoft, Asobo Studio, NVIDIA, iniBuilds or Fenix Simulations.</i></sub>
-</div>
+<p align="center"><sub><i>Not affiliated with Microsoft, Asobo Studio, NVIDIA, iniBuilds or Fenix Simulations.</i></sub></p>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

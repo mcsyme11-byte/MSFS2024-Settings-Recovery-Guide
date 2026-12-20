@@ -1,0 +1,14 @@
+#!/bin/sh
+# MSFS 2024 Settings Recovery Guide · commit check · © 2026 Malcolm Syme · mcsyme11@gmail.com
+# Refuses a commit while CLAUDE.md has changed since it was last read (sh dev/read-rules.sh), or when the staged
+# files break the wording and privacy check.
+R=$(git rev-parse --show-toplevel)
+G=$(git rev-parse --git-dir)
+case "$G" in /*) ;; *) G="$R/$G" ;; esac
+NOW=$(sha256sum "$R/CLAUDE.md" | cut -d' ' -f1)
+if [ ! -f "$G/rules-read" ] || [ "$(cat "$G/rules-read")" != "$NOW" ]; then
+  echo "Commit refused: CLAUDE.md changed since it was last read. Run: sh dev/read-rules.sh"; exit 1
+fi
+[ -z "$(git diff --cached --name-only --diff-filter=ACM)" ] && exit 0
+git diff --cached --name-only --diff-filter=ACM -z | xargs -0 python3 "$R/dev/check_wording.py" --files \
+  || { echo "Commit refused: fix the lines above."; exit 1; }

@@ -1,3 +1,5 @@
+<img src="../brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # How to restore a snapshot
 
 Use this to put the sim back to any recorded setup: the [baseline](../settings/baseline-2026-12-19.md), the
@@ -13,7 +15,7 @@ setting changes get stutterier on their own.
 
 ## 1. Main graphics page
 
-1. In flight, press **Esc** → **Settings**. (If clicking Settings only highlights it, double-click it.)
+1. In flight, press **Esc** › **Settings**. (If clicking Settings only highlights it, double-click it.)
 2. The **General** tab and **Graphics** in the left list open by default.
 3. Set each row from the snapshot's first table, top to bottom.
    - **Render scaling:** click the number box, select the number (Ctrl+A), type the value, press Enter.
@@ -32,17 +34,17 @@ setting changes get stutterier on their own.
 
 ## 3. Camera and interface
 
-- **Camera:** Settings → General → **Camera** (in the left list, between Online and Flight Model) → Cockpit and
+- **Camera:** Settings › General › **Camera** (in the left list, between Online and Flight Model) › Cockpit and
   External sections.
-- **Cockpit Interaction System:** Settings → General → **Flight Interface**.
+- **Cockpit Interaction System:** Settings › General › **Flight Interface**.
 
 ## 4. NVIDIA and Windows
 
-- **NVIDIA app:** Graphics → Program Settings → Microsoft Flight Simulator 2024. Change single rows only; never
+- **NVIDIA app:** Graphics › Program Settings › Microsoft Flight Simulator 2024. Change single rows only; never
   press "Optimize".
-- **NVIDIA Control Panel:** 3D Settings → Manage 3D Settings → Program Settings → the sim. **Restore** resets the
+- **NVIDIA Control Panel:** 3D Settings › Manage 3D Settings › Program Settings › the sim. **Restore** resets the
   sim's profile.
-- **Windows:** Settings → System → Display → Graphics → Advanced graphics settings.
+- **Windows:** Settings › System › Display › Graphics › Advanced graphics settings.
 
 ## 5. Save and check
 
@@ -51,6 +53,4 @@ Write the result in `CHANGELOG.md`.
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

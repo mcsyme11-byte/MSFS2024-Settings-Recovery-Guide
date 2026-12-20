@@ -1,3 +1,5 @@
+<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # Licence
 
 Copyright (c) 2026 Malcolm Syme (mcsyme11@gmail.com). All rights reserved.
@@ -11,6 +13,4 @@ a product of Fenix Simulations. This repository is not made by, endorsed by or a
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

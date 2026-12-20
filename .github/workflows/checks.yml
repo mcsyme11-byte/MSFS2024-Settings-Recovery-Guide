@@ -1,0 +1,15 @@
+# MSFS 2024 Settings Recovery Guide · checks after every push · © 2026 Malcolm Syme · mcsyme11@gmail.com
+name: Checks
+on:
+  push:
+  pull_request:
+jobs:
+  wording:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Wording and privacy check
+        run: python3 dev/check_wording.py

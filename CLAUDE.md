@@ -1,3 +1,5 @@
+<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # Instructions for AI agents working in this repository
 
 This repository is a public record of the MSFS 2024, NVIDIA and Windows settings on one simulator PC, so any setup
@@ -43,18 +45,30 @@ Neutral, professional documentation, not conversation. Refer to Malcolm Syme as 
 and email stay in every credit line). Record decisions as dated facts ("Decided 2026-12-20: …"). Keep every number,
 menu path and value exact. Menu paths use "›" between steps.
 
-## Footer for every document
+## Patch and footer for every document
+
+The first line of every document is the patch (a placeholder until the real patch is adopted; use the path
+relative to the document):
+
+```
+<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+```
+
+The last line is the credit, under a rule:
 
 ```
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
 ```
+
+## Checks
+
+Run once per clone: `sh dev/setup-workspace.sh`. Read the rules with `sh dev/read-rules.sh` (the commit check
+refuses a commit while `CLAUDE.md` has changed since it was last read). Before every push:
+`python3 dev/check_wording.py` must say `no problems`. GitHub runs the same check after every push. Never work
+around a check.
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

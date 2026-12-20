@@ -1,3 +1,5 @@
+<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # Changelog
 
 Every settings change, newest first. Times are local (Mountain Time). FPS figures are from the NVIDIA overlay at the
@@ -5,6 +7,16 @@ same gate (iniBuilds A350 at KJFK, night) unless noted. "Base" FPS is the sim's 
 generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-20
+
+### 17:45 · Repository: CMGitR format adopted
+
+Decided 2026-12-20: every document carries the repository's patch (a placeholder,
+`brand/settings-guide-patch-placeholder.svg`, until the real patch is adopted) as its first line and the credit
+"MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · mcsyme11@gmail.com" as its last line. The baseline
+snapshot received only this patch and footer change; its values are untouched. The research notes were reworded
+into neutral documentation style with every fact, number and link kept. `TODO.md` lists the open items.
+`dev/check_wording.py`, the commit check (`.githooks/pre-commit`) and the GitHub workflow "Checks" were added from
+CMGitR's checks module. No settings changed.
 
 ### 17:25 · Repository: CMGitR baseline adopted
 
@@ -101,6 +113,4 @@ The original setup was recorded on screen: [`settings/baseline-2026-12-19.md`](s
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>

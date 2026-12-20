@@ -1,3 +1,5 @@
+<img src="../brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+
 # Snapshot: YYYY-MM-DD (short name)
 
 Copy this file to `settings/YYYY-MM-DD-short-name.md` and fill in every row from the screen. Write "same as
@@ -61,6 +63,4 @@ Result: FPS, 1% low, GPU %, GPU memory, and how smooth taxi, takeoff, landing an
 
 ---
 
-<div align="center">
-<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
-</div>
+<p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
