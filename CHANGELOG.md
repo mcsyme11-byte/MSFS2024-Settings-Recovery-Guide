@@ -1,0 +1,100 @@
+# Changelog
+
+Every settings change, newest first. Times are local (Mountain Time). FPS figures are from the NVIDIA overlay at the
+same gate (iniBuilds A350 at KJFK, night) unless noted. "Base" FPS is the sim's real frame rate before frame
+generation, as shown by the Ramp traffic tool.
+
+## 2026-12-20
+
+### 14:50 · Settings from the similar-rigs comparison (set by hand, mid-flight)
+
+Set from the table in `research/MSFS 2024 settings for similar rigs.md`. Not yet read back on screen; see
+`settings/current.md` for the ⚠ unconfirmed marks.
+
+| Where | Setting | Old | New |
+|---|---|---|---|
+| Graphics | Render scaling (TAA) | 120 | 110 |
+| Graphics | Max Frame Rate | Off | On, 40 |
+| Graphics | Dynamic Settings | On, target 85 | Off |
+| Advanced | Displacement Mapping | On | Off |
+| Advanced | Plants / Rocks / Grass (optional) | High | Medium |
+| Advanced | Water waves | High | Medium |
+| Advanced | Raytraced Shadows | On | Off |
+| Advanced | Windshield Effects | High | Medium |
+| Advanced | Ambient Occlusion | Ultra | High |
+| Advanced | Depth Of Field | Ultra | Off |
+| Advanced | Motion Blur | Ultra | Off |
+| Advanced | Glass Cockpit refresh rate | High | Medium |
+| Advanced | Characters Quantity / Quality | High / High | Low / Low |
+| Advanced | Road Traffic / Sea Traffic | Medium / Medium | Low / Low |
+| Advanced | Fauna Density | Medium | Off |
+
+Result: to be recorded after a fresh-start test flight.
+
+### 12:32 · NVIDIA app V-Sync
+
+| Where | Setting | Old | New | Result |
+|---|---|---|---|---|
+| NVIDIA app › MSFS 2024 | Vertical Sync | Off | On | Fixed the blocky "pixelation" when panning in the cabin (screen tearing above 144 FPS). |
+
+### 02:07 · Full restore to the baseline
+
+After a night of tuning made stutters worse, every MSFS setting was put back to the
+[baseline](settings/baseline-2026-12-19.md) and verified on screen.
+
+| Where | Setting | Old | New |
+|---|---|---|---|
+| Graphics | Render scaling | 110 | 120 |
+| Advanced | Motion Blur | Off | Ultra |
+| Advanced | Glass Cockpit refresh rate | Medium | High |
+| Advanced | Characters Quantity | Low | High |
+
+### 01:58 – 02:05 · Second tuning round (later reverted)
+
+Ramp traffic on for every test. Start: 120 FPS, 1% low 57, GPU 69%.
+
+| Where | Setting | Old | New | Result |
+|---|---|---|---|---|
+| Ramp | Static aircraft | Cleared | Put back (90) | Ramp base FPS 45 → 39 |
+| Advanced | Off Screen Terrain Pre-Caching | Medium | High | |
+| Advanced | Motion Blur | Ultra | Off | |
+| Advanced | Characters Quantity | High | Low | After these three: 111 FPS, 1% low 48 |
+| Graphics | Render scaling | 120 | 110 | 113 FPS, 1% low 57 |
+
+Pilot report: stutters felt worse, so all of it was reverted at 02:07.
+
+### 01:46 · Rollback of the first round's main-page changes
+
+Pilot reported about 23 FPS. Dynamic Settings Off had removed the sim's automatic quality reduction, so full High
+settings at render scale 120 overloaded the GPU (98% in the menu).
+
+| Where | Setting | Old | New | Result |
+|---|---|---|---|---|
+| Graphics | Anti-aliasing | DLSS Quality | TAA, render scaling 120 (put back by the pilot) | |
+| Graphics | Dynamic Settings | Off | On, target 85 | |
+| Graphics | Framerate Multiplier | 2X | 3X | 123 FPS, 1% low 58, GPU 93% |
+
+### 01:40 · First tuning round (main-page items later reverted)
+
+| Where | Setting | Old | New | Result |
+|---|---|---|---|---|
+| Graphics | Dynamic Settings | On, target 85 | Off | |
+| Graphics | Anti-aliasing | TAA, render scaling 120 | DLSS Super Resolution, Quality | Cockpit displays looked fuzzy; rejected |
+| Graphics | Framerate Multiplier | 3X | 2X | |
+| Advanced | Glass Cockpit refresh rate | High | Medium | |
+| Advanced | Off Screen Terrain Pre-Caching | High | Medium | |
+| Ramp | Static aircraft | 90 | Cleared (temporary test) | Base FPS 31 → 38 |
+
+After the first five: 68 FPS (2X), GPU 67%, CPU 42%. The GPU was not the limit: the sim's main thread (CPU side)
+set the base frame rate.
+
+## 2026-12-19 · Baseline recorded
+
+The original setup was recorded on screen: [`settings/baseline-2026-12-19.md`](settings/baseline-2026-12-19.md).
+111 FPS, 1% low 57, GPU 75%, CPU 42%, GPU memory 17.3 GB in use (over the card's 16 GB).
+
+---
+
+<div align="center">
+<sub>© 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub>
+</div>

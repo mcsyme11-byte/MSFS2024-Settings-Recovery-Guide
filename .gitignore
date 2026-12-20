@@ -1,0 +1,11 @@
+# Never commit simulator or aircraft configuration files
+UserCfg.opt
+*.cfg
+*.opt
+# Never commit raw logs or exports from the PC (may hold user names and paths)
+*.log
+*.dmp
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
