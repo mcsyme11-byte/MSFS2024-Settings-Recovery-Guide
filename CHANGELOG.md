@@ -8,6 +8,11 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-20
 
+### 22:45 · Repository: patch files verified
+
+`brand/make.py` rebuilt all 13 patch and mark files byte for byte identical to the committed copies, and every size
+from 16 to 256 px was checked on screen. No settings changed.
+
 ### 22:40 · Repository: trademark line and ring text
 
 Decided 2026-12-20: every document carries "The Settings Recovery Guide patch is a trademark of Malcolm Syme." under

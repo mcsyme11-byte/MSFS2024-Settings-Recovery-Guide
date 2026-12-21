@@ -21,7 +21,8 @@ Documents show `export/settings-guide-patch-128.png` at 72 px as their first lin
 - **This folder is the master copy.** The logo is changed only in `make.py`, never by editing an SVG or PNG by
   hand. After a change, send a short handoff to the portfolio edits chat.
 - **To rebuild every file:** `python3 brand/make.py <path to Gelasio .ttf>`. It needs python3 with fontTools,
-  Pillow and cairosvg.
+  Pillow and cairosvg. The Latin 400 file from the npm package `@fontsource/gelasio` works once converted from
+  WOFF2 to TTF with fontTools.
 - **The ring text is outlines** made from Gelasio (SIL Open Font License), so no font is needed to show the SVG.
 - **Credits:** every SVG and `make.py` carry the credit comment, and every PNG carries the copyright in its
   metadata. Keep both on any rebuilt file.
@@ -29,7 +30,9 @@ Documents show `export/settings-guide-patch-128.png` at 72 px as their first lin
 ## Source
 
 Copied unchanged from mcsyme11-byte/mcsyme11-byte.github.io, commit 4c22545, folder `brand/patches/settings-guide/`,
-on Dec 20, 2026. Each file was checked against that commit with `cmp`.
+on Dec 20, 2026. Each file was checked against that commit with `cmp`. A rebuild with `make.py` on Dec 20, 2026
+produced all 13 files byte for byte identical to the committed ones, and every size from 16 to 256 px was checked
+on screen.
 
 ---
 
