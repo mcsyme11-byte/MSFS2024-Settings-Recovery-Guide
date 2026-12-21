@@ -8,6 +8,13 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-21
 
+### 10:58 · Repository: trademark line in the brand files
+
+The trademark line "The Settings Recovery Guide patch is a trademark of Malcolm Syme." was added to the header of
+`brand/make.py`, to the credit comment it writes into the patch and both marks, and to the PNGs' Copyright field.
+All 13 files were rebuilt; every drawing is unchanged (SVG bodies identical, PNG pixels identical), only the credit
+text and metadata differ. No settings changed.
+
 ### 02:05 · Render scaling, KORD
 
 iniBuilds A350 at a gate at KORD, fresh start of MSFS, Ramp traffic on. Readings from Developer Mode.

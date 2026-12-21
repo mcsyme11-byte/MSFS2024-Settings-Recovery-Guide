@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # MSFS 2024 Settings Recovery Guide · brand files · © 2026 Malcolm Syme · mcsyme11@gmail.com
+# The Settings Recovery Guide patch is a trademark of Malcolm Syme.
 #
 # Makes every logo file in brand/ from the drawing below, so the logo is only ever changed here:
 #   - brand/patch/settings-guide-patch.svg            the mission patch, ring text as shapes (64 px and larger)
@@ -49,7 +50,8 @@ GREEN, CREAM, MUTED = '#8FB996', '#EDE6D3', '#98A0AB'
 GRADIENT = ('<radialGradient id="sg-g" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#26324A"/>'
             '<stop offset="1" stop-color="#0E1520"/></radialGradient>')
 CREDIT_TEXT = NAME + ' {what} · © 2026 Malcolm Syme · mcsyme11@gmail.com'
-CREDIT = '<!-- ' + CREDIT_TEXT + ' -->\n'
+TRADEMARK = 'The Settings Recovery Guide patch is a trademark of Malcolm Syme.'
+CREDIT = '<!-- ' + CREDIT_TEXT + ' · ' + TRADEMARK + ' -->\n'
 
 # The drawing, on a 24-unit grid: a restore arrow (an arc that ends in an arrowhead, travelling back to the left)
 # over three sliders. Each slider is (height of its track, position of its knob).
@@ -172,7 +174,7 @@ def png(svg_text, size):
 
 def save(image, path, what):
     info = PngInfo()
-    info.add_text('Copyright', '© 2026 Malcolm Syme · mcsyme11@gmail.com')
+    info.add_text('Copyright', '© 2026 Malcolm Syme · mcsyme11@gmail.com · ' + TRADEMARK)
     info.add_text('Title', CREDIT_TEXT.format(what=what).split(' · ')[0])
     image.save(path, pnginfo=info)
 
