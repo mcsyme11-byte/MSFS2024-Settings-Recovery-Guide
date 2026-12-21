@@ -54,12 +54,13 @@ The first line of every document is the mission patch (adopted 2026-12-20; the r
 <img src="brand/export/settings-guide-patch-128.png" width="72" align="right" alt="Settings Recovery Guide patch">
 ```
 
-The last line is the credit, under a rule:
+The credit goes under a rule, with the trademark line under it as the last line:
 
 ```
 ---
 
 <p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
+<p align="center"><sub><i>The Settings Recovery Guide patch is a trademark of Malcolm Syme.</i></sub></p>
 ```
 
 ## Checks
@@ -72,3 +73,4 @@ around a check.
 ---
 
 <p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
+<p align="center"><sub><i>The Settings Recovery Guide patch is a trademark of Malcolm Syme.</i></sub></p>

@@ -8,6 +8,12 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-20
 
+### 22:40 · Repository: trademark line and ring text
+
+Decided 2026-12-20: every document carries "The Settings Recovery Guide patch is a trademark of Malcolm Syme." under
+its credit line; "MSFS" stays out of the claim because it is Microsoft's name. The patch keeps the short ring text
+"SETTINGS RECOVERY GUIDE". No settings changed.
+
 ### 22:35 · Repository: mission patch adopted
 
 Decided 2026-12-20: the mission patch is option B of three mock-ups (three settings sliders under a restore arrow).
@@ -133,3 +139,4 @@ The original setup was recorded on screen: [`settings/baseline-2026-12-19.md`](s
 ---
 
 <p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
+<p align="center"><sub><i>The Settings Recovery Guide patch is a trademark of Malcolm Syme.</i></sub></p>

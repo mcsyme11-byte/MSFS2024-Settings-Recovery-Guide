@@ -20,13 +20,7 @@ pilot's own pace.
 - [ ] Volumetric clouds Ultra once the rest is smooth.
 - [ ] When a setup is confirmed good, save it as a dated snapshot in `settings/`.
 
-## Repository
-
-- [ ] Trademark line under every credit line, once the pilot decides its wording (suggested: "The Settings Recovery
-      Guide patch is a trademark of Malcolm Syme."; "MSFS" is Microsoft's name and stays out of the claim).
-- [ ] Ring text: the short form "SETTINGS RECOVERY GUIDE" is in use; the long form would add "MSFS 2024". The pilot
-      decides whether to keep it.
-
 ---
 
 <p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
+<p align="center"><sub><i>The Settings Recovery Guide patch is a trademark of Malcolm Syme.</i></sub></p>

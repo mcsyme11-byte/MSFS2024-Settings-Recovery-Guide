@@ -64,3 +64,4 @@ Result: FPS, 1% low, GPU %, GPU memory, and how smooth taxi, takeoff, landing an
 ---
 
 <p align="center"><sub>MSFS 2024 Settings Recovery Guide · © 2026 Malcolm Syme · All rights reserved · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></sub></p>
+<p align="center"><sub><i>The Settings Recovery Guide patch is a trademark of Malcolm Syme.</i></sub></p>
