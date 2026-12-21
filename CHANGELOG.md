@@ -15,7 +15,7 @@ from Tokyo, so the limiter was turned off and Dynamic Settings turned on. Values
 
 | Where | Setting | Old | New | Result |
 |---|---|---|---|---|
-| Graphics | Max Frame Rate | On (40, then 30 at KORD) | Off | |
+| Graphics | Max Frame Rate | On (40 recorded; a 30 cap was suggested at KORD, value not confirmed) | Off | |
 | Graphics | Dynamic Settings | Off | On, target 70 | Smoother camera movement than with the limiter (pilot report) |
 
 ### 10:58 · Repository: trademark line in the brand files
