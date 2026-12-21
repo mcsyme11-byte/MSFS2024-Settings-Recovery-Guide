@@ -7,7 +7,7 @@ pilot's own pace.
 
 ## Settings to confirm
 
-- [ ] Read back every value marked "⚠ unconfirmed" in `settings/current.md` on screen, and remove the marks.
+- [ ] Read back the camera and Flight Interface values in `settings/current.md` on screen.
 - [ ] Record Settings › General › Camera: Cockpit and External Freelook Momentum, and Camera Shake.
 - [ ] Record Settings › General › Flight Interface › Cockpit Interaction System.
 

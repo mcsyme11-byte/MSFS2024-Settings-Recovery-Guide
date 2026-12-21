@@ -8,6 +8,24 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-21
 
+### 11:20 · All graphics settings read on screen
+
+The pilot's screenshots of every graphics page were read and `settings/current.md` was rewritten from them; every
+⚠ unconfirmed mark on the graphics pages is gone. Values that differ from the Dec 20, 2026 table entry:
+
+| Where | Setting | Recorded before | On screen |
+|---|---|---|---|
+| Advanced | Terrain Level of Detail | 175 | 190 |
+| Advanced | Objects Level of Detail | 170 | 190 |
+| Advanced | Plants | Medium | High |
+| Advanced | Volumetric clouds | High | Ultra |
+| Advanced | Water waves | Medium | High |
+| Advanced | Depth Of Field | Off | Low |
+| Advanced | Motion Blur | Off | High |
+| Advanced | Glass Cockpit refresh rate | Medium | High |
+| Advanced | Road Traffic | Low | Medium |
+| Advanced | Seatbelt visibility | On | Off |
+
 ### Daytime · Frame rate limiter replaced by Dynamic Settings (Tokyo departure)
 
 Reported by the pilot: with the in-sim frame rate limiter on, camera movement felt choppy and uneven on departure
