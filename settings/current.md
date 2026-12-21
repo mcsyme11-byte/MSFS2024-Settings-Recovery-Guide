@@ -21,11 +21,11 @@ Changed rows are in **bold**. To undo a row, set it back to the "Baseline" value
 | Anti-aliasing | TAA | TAA |
 | **Render scaling** | **100** (read from Developer Mode on Dec 21, 2026: render 2560x1440) | 120 |
 | AMD FidelityFX Sharpening | 100 | 100 |
-| **Max Frame Rate** | **On, 40 ⚠ unconfirmed** (47 at medium airports) | Off |
+| Max Frame Rate | Off (reported by the pilot, Dec 21, 2026) | Off |
 | Frame Generation | NVIDIA DLSS | NVIDIA DLSS |
 | Framerate Multiplier | 3X | 3X |
 | V-Sync | Off (V-Sync is On in the NVIDIA app instead) | Off |
-| **Dynamic Settings** | **Off ⚠ unconfirmed** | On, target 85 |
+| **Dynamic Settings** | **On, target 70** (reported by the pilot, Dec 21, 2026) | On, target 85 |
 | Global Rendering Quality | Custom | Custom |
 
 ## MSFS › Settings › General › Graphics › Global Rendering Quality › Advanced Settings

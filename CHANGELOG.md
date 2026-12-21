@@ -8,6 +8,16 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-21
 
+### Daytime · Frame rate limiter replaced by Dynamic Settings (Tokyo departure)
+
+Reported by the pilot: with the in-sim frame rate limiter on, camera movement felt choppy and uneven on departure
+from Tokyo, so the limiter was turned off and Dynamic Settings turned on. Values as reported, not yet read on screen.
+
+| Where | Setting | Old | New | Result |
+|---|---|---|---|---|
+| Graphics | Max Frame Rate | On (40, then 30 at KORD) | Off | |
+| Graphics | Dynamic Settings | Off | On, target 70 | Smoother camera movement than with the limiter (pilot report) |
+
 ### 10:58 · Repository: trademark line in the brand files
 
 The trademark line "The Settings Recovery Guide patch is a trademark of Malcolm Syme." was added to the header of
