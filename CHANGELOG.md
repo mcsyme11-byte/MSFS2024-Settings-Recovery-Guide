@@ -8,6 +8,11 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-20
 
+### 18:10 · Repository: mission patch back on
+
+Decided 2026-12-20: this repository keeps a mission patch; this replaces the 18:00 decision. The portfolio chat is
+making it, and the to-do is open again in `TODO.md`. No settings changed.
+
 ### 18:00 · Repository: no mission patch
 
 Decided 2026-12-20: this repository does not get a mission patch; the patch request to the portfolio chat is

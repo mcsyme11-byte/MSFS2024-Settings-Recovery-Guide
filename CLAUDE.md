@@ -47,8 +47,8 @@ menu path and value exact. Menu paths use "›" between steps.
 
 ## Patch and footer for every document
 
-The first line of every document is the placeholder mark (decided 2026-12-20: no mission patch for this
-repository; the mark may stay). Use the path relative to the document:
+The first line of every document is the patch (a placeholder until the real patch is adopted; the patch is
+being made by the portfolio chat). Use the path relative to the document:
 
 ```
 <img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">

@@ -36,7 +36,7 @@ each one.
 | [`research/`](research/) | The research behind the settings: stutter causes and what similar PCs run. |
 | [`TODO.md`](TODO.md) | Open items: values to confirm, tests to fly, repository work. |
 | [`dev/`](dev/) | The wording and privacy check (`check_wording.py`) and the commit check setup. GitHub runs the check after every push. |
-| [`brand/`](brand/) | The repository's placeholder mark (no mission patch is planned). |
+| [`brand/`](brand/) | The repository's patch (a placeholder until the real patch is adopted). |
 
 ## Rules for keeping this record
 
