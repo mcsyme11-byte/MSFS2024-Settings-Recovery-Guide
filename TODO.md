@@ -1,4 +1,4 @@
-<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+<img src="brand/export/settings-guide-patch-128.png" width="72" align="right" alt="Settings Recovery Guide patch">
 
 # To-do
 
@@ -22,9 +22,10 @@ pilot's own pace.
 
 ## Repository
 
-- [ ] Mission patch: waiting on the portfolio chat (being made from its three mock-ups). When it arrives, check the
-      files, merge them into `brand/`, record the patch as adopted, replace the placeholder first line in every
-      document, and add the trademark line the developer chooses under every credit line.
+- [ ] Trademark line under every credit line, once the pilot decides its wording (suggested: "The Settings Recovery
+      Guide patch is a trademark of Malcolm Syme."; "MSFS" is Microsoft's name and stays out of the claim).
+- [ ] Ring text: the short form "SETTINGS RECOVERY GUIDE" is in use; the long form would add "MSFS 2024". The pilot
+      decides whether to keep it.
 
 ---
 

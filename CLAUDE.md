@@ -1,4 +1,4 @@
-<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+<img src="brand/export/settings-guide-patch-128.png" width="72" align="right" alt="Settings Recovery Guide patch">
 
 # Instructions for AI agents working in this repository
 
@@ -47,11 +47,11 @@ menu path and value exact. Menu paths use "›" between steps.
 
 ## Patch and footer for every document
 
-The first line of every document is the patch (a placeholder until the real patch is adopted; the patch is
-being made by the portfolio chat). Use the path relative to the document:
+The first line of every document is the mission patch (adopted 2026-12-20; the rules for each size are in
+`brand/README.md`). Use the path relative to the document:
 
 ```
-<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+<img src="brand/export/settings-guide-patch-128.png" width="72" align="right" alt="Settings Recovery Guide patch">
 ```
 
 The last line is the credit, under a rule:

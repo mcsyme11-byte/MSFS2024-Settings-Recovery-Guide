@@ -1,4 +1,4 @@
-<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+<img src="brand/export/settings-guide-patch-128.png" width="72" align="right" alt="Settings Recovery Guide patch">
 
 # Changelog
 
@@ -7,6 +7,15 @@ same gate (iniBuilds A350 at KJFK, night) unless noted. "Base" FPS is the sim's 
 generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-20
+
+### 22:35 · Repository: mission patch adopted
+
+Decided 2026-12-20: the mission patch is option B of three mock-ups (three settings sliders under a restore arrow).
+The files were copied unchanged from mcsyme11-byte/mcsyme11-byte.github.io, commit 4c22545,
+`brand/patches/settings-guide/` (`make.py`, `patch/`, `mark/`, `export/`), and each copy was checked with `cmp`.
+Every document's first line now shows `brand/export/settings-guide-patch-128.png` at 72 px, and the placeholder SVG
+was removed. `brand/` is the master copy from now on. The trademark line waits on the pilot's choice of wording.
+No settings changed.
 
 ### 18:10 · Repository: mission patch back on
 

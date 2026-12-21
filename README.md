@@ -1,4 +1,4 @@
-<img src="brand/settings-guide-patch-placeholder.svg" width="72" align="right" alt="MSFS 2024 Settings Recovery Guide patch (placeholder)">
+<img src="brand/export/settings-guide-patch-128.png" width="72" align="right" alt="Settings Recovery Guide patch">
 
 # MSFS 2024 Settings Recovery Guide
 
@@ -36,7 +36,7 @@ each one.
 | [`research/`](research/) | The research behind the settings: stutter causes and what similar PCs run. |
 | [`TODO.md`](TODO.md) | Open items: values to confirm, tests to fly, repository work. |
 | [`dev/`](dev/) | The wording and privacy check (`check_wording.py`) and the commit check setup. GitHub runs the check after every push. |
-| [`brand/`](brand/) | The repository's patch (a placeholder until the real patch is adopted). |
+| [`brand/`](brand/) | The mission patch and its small marks, with the size rules ([`brand/README.md`](brand/README.md)). |
 
 ## Rules for keeping this record
 
