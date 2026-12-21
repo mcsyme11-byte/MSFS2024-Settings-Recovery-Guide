@@ -19,7 +19,7 @@ Changed rows are in **bold**. To undo a row, set it back to the "Baseline" value
 | Exposure Compensation EV | -0.75 | -0.75 |
 | Full screen resolution | 2560x1440 | 2560x1440 |
 | Anti-aliasing | TAA | TAA |
-| **Render scaling** | **110 ⚠ unconfirmed** | 120 |
+| **Render scaling** | **100** (read from Developer Mode on Dec 21, 2026: render 2560x1440) | 120 |
 | AMD FidelityFX Sharpening | 100 | 100 |
 | **Max Frame Rate** | **On, 40 ⚠ unconfirmed** (47 at medium airports) | Off |
 | Frame Generation | NVIDIA DLSS | NVIDIA DLSS |

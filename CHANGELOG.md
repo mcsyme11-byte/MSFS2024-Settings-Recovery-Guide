@@ -6,6 +6,18 @@ Every settings change, newest first. Times are local (Mountain Time). FPS figure
 same gate (iniBuilds A350 at KJFK, night) unless noted. "Base" FPS is the sim's real frame rate before frame
 generation, as shown by the Ramp traffic tool.
 
+## 2026-12-21
+
+### 02:05 · Render scaling, KORD
+
+iniBuilds A350 at a gate at KORD, fresh start of MSFS, Ramp traffic on. Readings from Developer Mode.
+
+| Where | Setting | Old | New | Result |
+|---|---|---|---|---|
+| Graphics | Render scaling (TAA) | 125 (render 3200x1800; the guide had recorded 110 as unconfirmed) | 100 (render 2560x1440) | GPU memory 15630 / 14610 MB (over budget) → 12917 / 14258 MB (under budget). Main thread 32.5 → 28.8 ms, still the limit. Frame time 35.6 → 29.5 ms. |
+
+Remaining: micro stutters when the camera is moved with the mouse. Manipulators (cockpit interaction) at 14.5–19.1 ms.
+
 ## 2026-12-20
 
 ### 22:45 · Repository: patch files verified
