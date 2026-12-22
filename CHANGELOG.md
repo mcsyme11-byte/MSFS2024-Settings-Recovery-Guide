@@ -8,6 +8,13 @@ generation, as shown by the Ramp traffic tool.
 
 ## 2026-12-21
 
+### Evening · Control flight in the Fenix A321 (LSZH › ESSA)
+
+No settings were changed. With the settings in `settings/current.md` and Ramp static aircraft in use, the pilot
+flew the Fenix A321 from Zurich to Stockholm Arlanda, both large airports, and reported no stutter problems. Result:
+the camera micro stutters at large airports are specific to the iniBuilds A350 V2, not to the sim settings or the
+PC.
+
 ### 11:20 · All graphics settings read on screen
 
 The pilot's screenshots of every graphics page were read and `settings/current.md` was rewritten from them; every
