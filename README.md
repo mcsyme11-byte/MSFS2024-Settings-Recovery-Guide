@@ -31,6 +31,7 @@ each one.
 | [`settings/nvidia.md`](settings/nvidia.md) | NVIDIA app and NVIDIA Control Panel settings. |
 | [`settings/windows.md`](settings/windows.md) | Windows display and graphics settings. |
 | [`docs/RESTORE.md`](docs/RESTORE.md) | Step-by-step: how to put any snapshot back, menu by menu. |
+| [`docs/ADDON-AUTOSTART.md`](docs/ADDON-AUTOSTART.md) | The add-ons that start with the sim (`exe.xml`) and how to restore that list. |
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change, dated, with old value → new value and the result. |
 | [`templates/snapshot-template.md`](templates/snapshot-template.md) | Blank form for recording a new snapshot. |
 | [`research/`](research/) | The research behind the settings: stutter causes and what similar PCs run. |

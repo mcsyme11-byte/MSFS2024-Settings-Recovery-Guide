@@ -6,6 +6,21 @@ Every settings change, newest first. Times are local (Mountain Time). FPS figure
 same gate (iniBuilds A350 at KJFK, night) unless noted. "Base" FPS is the sim's real frame rate before frame
 generation, as shown by the Ramp traffic tool.
 
+## 2026-12-23
+
+### 00:06 · exe.xml restored: add-ons start with the sim again
+
+No sim settings changed. From about 2026-12-19, none of the add-ons in `exe.xml` started with the sim. The file was
+1,596 bytes of zeros, last written at 16:25 on 2026-12-18 during a forced power-off. With the sim closed and a
+one-time exception approved by the pilot for this file only, the blanked file was kept as `exe_broken.xml` and
+`exe.xml` was replaced with a byte-for-byte copy of the FSDT installer's backup (`exe_backup_fsdt.xml`, 2026-12-03).
+
+| Where | Item | Old | New | Result |
+|---|---|---|---|---|
+| `exe.xml` (Microsoft Store edition) | Add-on auto-start list | Blank (all zeros), 0 entries | Copy of `exe_backup_fsdt.xml`, 6 entries | 00:19: Fenix, FSUIPC7, GSX, Logbook, Ramp and vRAAS all start with the sim (pilot report) |
+
+The entries, the restore steps and the full step log are in [`docs/ADDON-AUTOSTART.md`](docs/ADDON-AUTOSTART.md).
+
 ## 2026-12-21
 
 ### Evening · Control flight in the Fenix A321 (LSZH › ESSA)
