@@ -11,6 +11,11 @@ pilot's own pace.
 - [ ] Record Settings › General › Camera: Cockpit and External Freelook Momentum, and Camera Shake.
 - [ ] Record Settings › General › Flight Interface › Cockpit Interaction System.
 
+## After every NVIDIA driver or NVIDIA app update
+
+- [ ] Check NVIDIA app › Graphics › Microsoft Flight Simulator 2024 › Driver Settings › Vertical sync is still On
+  (it was found reset on 2026-12-30). Check before a flight: the change only applies after a sim restart.
+
 ## Tests (one change per flight, fresh start of MSFS)
 
 - [ ] Rate the Dec 20, 2026 settings on a fresh start: taxi, takeoff, landing and panning at a large airport, and
