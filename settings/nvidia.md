@@ -8,7 +8,7 @@ Read on screen on 2026-12-20 unless marked otherwise.
 
 | Setting | Current | Before 2026-12-20 | Notes |
 |---|---|---|---|
-| **Vertical Sync** | **On** | Off | Changed 2026-12-20 12:32. Fixed the blocky "pixelation" when panning in the cabin, which was screen tearing above 144 FPS. Keep it On, with V-Sync Off in the sim. |
+| **Vertical Sync** | **On** | Off | Changed 2026-12-20 12:32. Fixed the blocky "pixelation" when panning in the cabin, which was screen tearing above 144 FPS. Keep it On, with V-Sync Off in the sim. Found no longer On and set On again on 2026-12-30 at 11:11 (Driver Settings table), after the tearing came back. |
 | DLSS Frame Generation override | Off (not overriding: the sim's own setting is used) | Off | "Off" here does not mean frame generation is off. |
 | "Optimize" button | Never pressed | — | It would raise Texture Resolution, Trees and Volumetric Clouds to Ultra and Terrain Shadows to 2048, which needs more GPU memory than 16 GB allows with heavy airliners. |
 

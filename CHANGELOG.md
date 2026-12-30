@@ -21,6 +21,14 @@ one-time exception approved by the pilot for this file only, the blanked file wa
 
 The entries, the restore steps and the full step log are in [`docs/ADDON-AUTOSTART.md`](docs/ADDON-AUTOSTART.md).
 
+## 2026-12-30
+
+### 11:11 · NVIDIA V-Sync set On again (Fenix, in flight)
+
+| Where | Setting | Old value | New value | Result |
+|---|---|---|---|---|
+| NVIDIA app › Graphics › Microsoft Flight Simulator 2024 › Driver Settings | Vertical sync | Not On (exact value not recorded) | On | ⚠ Pending: the pilot reported strong tearing and cockpit and cabin walls wobbling during fast camera moves. Not yet confirmed; may need a sim restart. If the wobbling remains, the next test is Framerate Multiplier 3X › 2X. |
+
 ## 2026-12-21
 
 ### Evening · Control flight in the Fenix A321 (LSZH › ESSA)
