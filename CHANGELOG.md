@@ -23,11 +23,11 @@ The entries, the restore steps and the full step log are in [`docs/ADDON-AUTOSTA
 
 ## 2026-12-30
 
-### 11:11 · NVIDIA V-Sync set On again (Fenix, in flight)
+### 11:11 · NVIDIA V-Sync set On again (Fenix)
 
 | Where | Setting | Old value | New value | Result |
 |---|---|---|---|---|
-| NVIDIA app › Graphics › Microsoft Flight Simulator 2024 › Driver Settings | Vertical sync | Not On (exact value not recorded) | On | ⚠ Pending: the pilot reported strong tearing and cockpit and cabin walls wobbling during fast camera moves. Not yet confirmed; may need a sim restart. If the wobbling remains, the next test is Framerate Multiplier 3X › 2X. |
+| NVIDIA app › Graphics › Microsoft Flight Simulator 2024 › Driver Settings | Vertical sync | Not On (exact value not recorded) | On | Fixed. The pilot had reported strong tearing and cockpit and cabin walls wobbling during fast camera moves; both were gone after a sim restart (11:15). The flight had to be restarted for the change to apply. |
 
 ## 2026-12-21
 
